@@ -1,13 +1,9 @@
-# ClickCap ⌨️🐹
+# 🐹 ClickCap ⌨️
+A cute mechanical keycap clicker web app.
 
-A kawaii pastel keycap clicker built with **Next.js (App Router)**,
-**TypeScript**, and **Tailwind CSS**. Tap the big ESC keycap, watch it press
-down with a rainbow glow, hear a click, feel a buzz (on supported devices),
-and rack up your click count — saved locally so it's still there next time
-you visit.
+## Play Online
 
-Everything lives on a single page; the bottom tab bar swaps between views
-with local component state (no routing, no reloads).
+👉 **[Click Here to Play](https://keycaps-peach.vercel.app/)**
 
 ## Features
 
@@ -30,14 +26,6 @@ with local component state (no routing, no reloads).
   any keycap skin, all unlocked for free)
 - Mobile-first, fully responsive, respects `prefers-reduced-motion`
 
-## Getting started
-
-```bash
-npm install
-npm run dev
-```
-
-Then open [http://localhost:3000](http://localhost:3000).
 
 ## Project structure
 
@@ -68,42 +56,7 @@ public/
   sounds/                Placeholder mp3 click sounds (see below)
 ```
 
-## Swapping in real click sounds
 
-`public/sounds/click-*.mp3` ship as **empty placeholder files** (one per
-switch). Because they can't play, the app falls back to a synthesized click
-— not a plain beep, but a layered "딸깍" sound (a short filtered-noise
-transient plus a tonal body) tuned per switch: Blue clicks twice in quick
-succession like a real clicky switch, Brown/Black have a warmer thump, Red
-is light and smooth, and Silent Red is heavily muffled. See
-`lib/useClickSound.ts` if you want to retune the profiles.
-
-To use real recorded audio instead: drop your own short `.mp3` clips into
-`public/sounds/` using the **same file names** — no code changes needed.
-See `public/sounds/README.md` for details.
-
-## Design note
-
-The big keycap and the picker thumbnails render real transparent PNG
-artwork from `public/keycaps/` (12 pieces: hamster, cat paw, capybara,
-bear, chick, rabbit, tulip, cherry blossom, clover, peach, star, heart).
-Add more skins by dropping a new transparent PNG into that folder and
-adding an entry to `SKINS` in `lib/constants.ts`.
-
-## Deploying to Vercel
-
-This is a standard Next.js app — no extra configuration required.
-
-1. Push this project to a Git repository.
-2. Import it at [vercel.com/new](https://vercel.com/new).
-3. Keep the default build settings (`next build`) and deploy.
-
-Or, from the CLI:
-
-```bash
-npm i -g vercel
-vercel
-```
 
 ## Tech notes
 
