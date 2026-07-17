@@ -1,0 +1,143 @@
+import { SkinOption, SwitchOption } from "./types";
+
+export const SWITCHES: SwitchOption[] = [
+  {
+    id: "blue",
+    label: "Cherry Blue",
+    koreanLabel: "청축",
+    description: "Clicky & crisp",
+    glow: "rgba(93, 143, 239, 0.5)",
+    accent: "#5D8FEF",
+    soundSrc: "/sounds/click-blue.mp3",
+  },
+  {
+    id: "brown",
+    label: "Cherry Brown",
+    koreanLabel: "갈축",
+    description: "Soft tactile bump",
+    glow: "rgba(196, 148, 98, 0.5)",
+    accent: "#C49462",
+    soundSrc: "/sounds/click-brown.mp3",
+  },
+  {
+    id: "red",
+    label: "Cherry Red",
+    koreanLabel: "적축",
+    description: "Smooth & linear",
+    glow: "rgba(239, 108, 108, 0.5)",
+    accent: "#EF6C6C",
+    soundSrc: "/sounds/click-red.mp3",
+  },
+  {
+    id: "black",
+    label: "Cherry Black",
+    koreanLabel: "흑축",
+    description: "Heavier linear feel",
+    glow: "rgba(90, 90, 100, 0.45)",
+    accent: "#5A5A64",
+    soundSrc: "/sounds/click-black.mp3",
+  },
+  {
+    id: "silent-red",
+    label: "Silent Red",
+    koreanLabel: "저소음적축",
+    description: "Whisper-quiet linear",
+    glow: "rgba(240, 154, 173, 0.5)",
+    accent: "#F09AAD",
+    soundSrc: "/sounds/click-silent-red.mp3",
+    quiet: true,
+  },
+];
+
+export const SKINS: SkinOption[] = [
+  {
+    id: "hamster",
+    label: "Hamster",
+    koreanLabel: "햄스터",
+    image: "/keycaps/hamster.png",
+    ring: "#E3A467",
+  },
+  {
+    id: "cat",
+    label: "Cat Paw",
+    koreanLabel: "냥발",
+    image: "/keycaps/cat.png",
+    ring: "#F5A8C4",
+  },
+  {
+    id: "capybara",
+    label: "Capybara",
+    koreanLabel: "카피바라",
+    image: "/keycaps/capybara.png",
+    ring: "#E8A65C",
+  },
+  {
+    id: "bear",
+    label: "Bear",
+    koreanLabel: "곰돌이",
+    image: "/keycaps/bear.png",
+    ring: "#D7A672",
+  },
+  {
+    id: "chick",
+    label: "Chick",
+    koreanLabel: "병아리",
+    image: "/keycaps/chick.png",
+    ring: "#F6C945",
+  },
+  {
+    id: "rabbit",
+    label: "Rabbit",
+    koreanLabel: "토끼",
+    image: "/keycaps/rabbit.png",
+    ring: "#E8CBA9",
+  },
+  {
+    id: "tulip",
+    label: "Tulip",
+    koreanLabel: "튤립",
+    image: "/keycaps/tulip.png",
+    ring: "#F2A8C4",
+  },
+  {
+    id: "cherryblossom",
+    label: "Cherry Blossom",
+    koreanLabel: "벚꽃",
+    image: "/keycaps/cherryblossom.png",
+    ring: "#F0A0BE",
+  },
+  {
+    id: "clover",
+    label: "Clover",
+    koreanLabel: "클로버",
+    image: "/keycaps/clover.png",
+    ring: "#7FB847",
+  },
+  {
+    id: "peach",
+    label: "Peach",
+    koreanLabel: "복숭아",
+    image: "/keycaps/peach.png",
+    ring: "#F5A9A0",
+  },
+  {
+    id: "star",
+    label: "Star",
+    koreanLabel: "별",
+    image: "/keycaps/star.png",
+    ring: "#F0C24E",
+  },
+  {
+    id: "heart",
+    label: "Heart",
+    koreanLabel: "하트",
+    image: "/keycaps/heart.png",
+    ring: "#F28FB0",
+  },
+];
+
+export const STORAGE_KEYS = {
+  clickCount: "clickcap:click-count",
+  switchId: "clickcap:switch-id",
+  skinId: "clickcap:skin-id",
+} as const;
